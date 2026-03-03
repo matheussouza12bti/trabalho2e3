@@ -1,0 +1,9 @@
+USE web_03mc;
+
+CREATE TABLE IF NOT EXISTS produtos_samuk (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(120) NOT NULL,
+  categoria VARCHAR(80) NOT NULL,
+  descricao TEXT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
