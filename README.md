@@ -29,10 +29,10 @@ Nome da tabela criada:
 ## Como rodar
 
 1. Entre em `backend` e instale dependencias:
-   - `npm install`
+   - `npm.cmd install`
 2. Copie `backend/.env.example` para `backend/.env` e ajuste usuario/senha do banco.
 3. Inicie o backend:
-   - `npm run dev`
+   - `npm.cmd run dev`
 4. Abra no navegador:
    - `frontend/lista.html`
    - `frontend/cadastro.html`
